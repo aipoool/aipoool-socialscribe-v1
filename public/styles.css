@@ -1,0 +1,44 @@
+@import url(https://fonts.googleapis.com/css2?family=Roboto&display=swap);
+
+.rounded-button {
+    cursor: pointer;
+    color: #537bda;
+    border: 2px solid #537bda;
+    background: 0 0;
+    margin: 6px; /* Increased margin by 2px */
+    padding: 4px 9px; /* Increased padding by 2px */
+    border-radius: 9999px;
+    font-size: 11.5px; /* Increased font size by 2px */
+    font-weight: 700;
+    font-family: Roboto, sans-serif;
+}
+
+.first-rounded-button {
+    margin-left: 6px; /* Increased margin-left by 2px */
+}
+
+.loading-animation {
+    box-shadow: 0 0 0 0 #f74d4d;
+    transform: scale(1);
+    animation: 2s infinite pulse_animation;
+}
+
+@keyframes pulse_animation {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 #f74d4d;
+    }
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 10px transparent;
+    }
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 transparent;
+    }
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}

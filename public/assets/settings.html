@@ -1,0 +1,72 @@
+<!doctypehtml>
+    <title>SocialScribe Settings</title>
+    <link href=../settings.css rel=stylesheet>
+    <link href=../lib/bootstrap.min.css rel=stylesheet>
+    <div class="container skipcss snipcss-6G7LP" id=login>
+        <div class="card login-card">
+            <div class="row no-gutters">
+                <div class=col-md-5><img alt=login src=./login-img.png class=login-card-img></div>
+                <div class=col-md-7>
+                    <div class=card-body>
+                        <div class=brand-wrapper><img alt=logo src=./icons//128.png class=logo></div>
+                        <p class=login-card-description>Please Log In to the Extension</p><button
+                            class="btn btn-block login-btn mb-4" id=loginBtn>Login</button> <a
+                            href=https://aipoool.com/about-us/ class=forgot-password-link>Curious about AIPOOOL ?</a>
+                        <p class=login-card-footer-text>Have feedbacks or queries? <a
+                                href=https://socialscribe.aipoool.com/feedback/ class=text-reset>Click
+                                here</a>
+                        <nav class=login-card-footer-nav><a href=https://aipoool.com/terms-conditions />Terms of
+                            use.</a>
+                            <a href=https://aipoool.com/privacy-policy />Privacy policy</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id=profile style=display:none>
+        <div class="wrapper bg-white mt-sm-5">
+            <h4 class="border-bottom pb-4"><img alt=logo src=./icons/32.png> Account settings</h4>
+            <div class="settings-section py-2">
+                <h5>User Information</h5>
+                <div class="row py-2">
+                    <div class="col-md-6">
+                        <label for="firstname">Username</label>
+                        <input type="text" class="bg-light form-control" id=userName>
+                    </div>
+                    <div class="col-md-6 pt-md-0 pt-3">
+                        <label for="lastname">Email</label>
+                        <input type="text" class="bg-light form-control" id=email>
+                    </div>
+                </div>
+            </div>
+            <div class="settings-section py-2">
+                <h5>SocialScribe Level</h5>
+                <div class="row py-2">
+                    <div class="col-md-12">
+                        <div class="star-rating" id="starRating">
+                            <span class="star" data-rating="1">&#9733;</span>
+                            <span class="star" data-rating="2">&#9733;</span>
+                            <span class="star" data-rating="3">&#9733;</span>
+                            <span class="star" data-rating="4">&#9733;</span>
+                            <span class="star" data-rating="5">&#9733;</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row py-2">
+                    <div class="col-md-6">
+                        <b>Usage</b>
+                    </div>
+                    <div class="col-md-6 pt-md-0 pt-3">
+                        <b id=usageText></b>
+                    </div>
+                </div>
+            </div>
+            <div class="border-bottom pb-4 py-3"></div>
+            <div class="pt-3 align-items-center d-sm-flex" id=deactivate>
+                <div><b>Logout from your account</b></div>
+                <div class=ml-auto><button class="btn danger" id=logoutBtn>Logout</button></div>
+            </div>
+        </div>
+    </div>
+    <script src=../lib/settings.min.js></script>

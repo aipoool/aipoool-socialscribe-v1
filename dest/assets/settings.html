@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>SocialScribe Settings</title>
+    <link rel="stylesheet" type="text/css" href="../settings.css">
+    <link rel="stylesheet" type="text/css" href="../lib/bootstrap.min.css">
+
+</head>
+<body>
+        <!-- <h2>Please Log In to the Extension</h2>
+        <div><button id="loginBtn">Log In</button></div> -->
+        <div class="container skipcss snipcss-6G7LP" id="login">
+            <div class="card login-card">
+                <div class="row no-gutters">
+                    <div class="col-md-5">
+                        <img src="./login-img.png" alt="login" class="login-card-img">
+                
+                    </div>
+                    <div class="col-md-7">
+                        <div class="card-body">
+                            <div class="brand-wrapper">
+                                <img src="./icons//128.png" alt="logo" class="logo">
+                            </div>
+                            <p class="login-card-description">Please Log In to the Extension</p>
+                            <button id="loginBtn" class="btn btn-block login-btn mb-4">Login</button>
+                            <a href="https://aipoool.com/about-us/" class="forgot-password-link">Curious about AIPOOOL ?</a>
+                            <p class="login-card-footer-text">Have feedbacks or queries? <a href="#!" class="text-reset">Click here</a></p>
+                            <nav class="login-card-footer-nav">
+                                <a href="#!">Terms of use.</a>
+                                <a href="#!">Privacy policy</a>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <div id="profile" style="display: none;">
+        <!-- <h2>User Profile</h2>
+        <p id="userName"></p>
+        <p id="email"></p>
+        <button id="logoutBtn">Logout</button> -->
+
+        <div class="wrapper bg-white mt-sm-5">
+            <h4 class="pb-4 border-bottom">
+                <img src="./icons/32.png" alt="logo">
+                Account settings</h4>
+        
+            <div class="py-2">
+                <div class="row py-2">
+                    <div class="col-md-6">
+                        <label for="firstname">Username</label>
+                        <input type="text" id="userName" class="bg-light form-control">
+                    </div>
+                    <div class="col-md-6 pt-md-0 pt-3">
+                        <label for="lastname">Email</label>
+                        <input type="text" id="email" class="bg-light form-control">
+                    </div>
+                </div>
+        
+                <div class="d-sm-flex align-items-center pt-3" id="deactivate">
+                    <div>
+                        <b>Usage</b>
+                    </div>
+                    <div class="ml-auto">
+                      <b id="usageText"></b>
+                    </div>
+                </div>
+              
+                <div class="py-3 pb-4 border-bottom">
+                </div>
+                <div class="d-sm-flex align-items-center pt-3" id="deactivate">
+                    <div>
+                        <b>Logout from your account</b>
+                    </div>
+                    <div class="ml-auto">
+                        <button class="btn danger" id="logoutBtn">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+    <script src="../lib/settings.js"></script>
+    <script src="../lib/bootstrap.bundle.min.js"></script>
+    <script src="../lib/jquery.min.js"></script>
+</body>
+</html>
