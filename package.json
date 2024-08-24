@@ -24,7 +24,7 @@
     "test": "react-scripts test",
     "build:prod": "react-scripts /prod build",
     "eject": "react-scripts eject",
-    "terser:js": "terser ./public/content.js -e -mt -c -o ./public/content.min.js"
+    "terser:js": "terser ./public/lib/settings.js -e -mt -c -o ./public/lib/settings.min.js"
   },
   "eslintConfig": {
     "extends": [

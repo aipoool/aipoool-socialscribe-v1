@@ -61,7 +61,6 @@ const backendUrl = "https://socialscribe-v1-backend.onrender.com"
 chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
         console.log("Entering the POST bg script")
         if("generate-comment" === request.type){
-            return (
                 fetch(backendUrl + "/api/generate-response", {
                     method: "POST",
                     headers: { 
@@ -93,12 +92,11 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
                 })
                 .catch((e) => {
                     sendResponse("Error occured , please try again 😞");
-                }), 
-                !0
-            );
+                });
+
+            return true; 
         }
         else if("get-button-count" === request.type){
-            return (
                 fetch(backendUrl + "/api/getCounter", {
                     method: "POST",
                     headers: { 
@@ -107,7 +105,6 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
                     },
                     body: JSON.stringify({
                         id: request.id,
-                        accessToken: request.accessToken
                     })
                 }).then((response) => response.json())
                 .then(data => {
@@ -133,15 +130,14 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
                 })
                 .catch((e) => {
                     sendResponse("Error occured , please try again 😞");
-                }), 
-                !0
-            );
+                });
+            return true;
         }
         else if("set-button-count" === request.type){
             const newCount = request.count; 
             userButtonCounts[request.id] = newCount;
 
-            return (
+
                 fetch(backendUrl + "/api/setCounter", {
                     method: "POST",
                     headers: { 
@@ -151,14 +147,12 @@ chrome.runtime.onMessage.addListener((request, sender, sendResponse) => {
                     body: JSON.stringify({
                         id: request.id,
                         count: newCount,
-                        accessToken: request.accessToken
                     })
                 })
                 .catch((e) => {
                     sendResponse("Error occured , please try again 😞");
-                }), 
-                !0
-            );
+                });
+            return true; 
         }
         else {
             console.log("Unknown request type" , request.type);

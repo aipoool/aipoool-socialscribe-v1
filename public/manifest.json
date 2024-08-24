@@ -3,7 +3,7 @@
   "key":"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAnSn2dQusnYKfkGg6mmVBp7oQqUx/XjCATUzPxANdNpOF63YLH31AuVCM57062m8nCZSWUvB/tW0wfzcdgIv61XhBbdOm8hsZVnh02cuh48KggwGAYsLxqnqi7vqal/BKxVKI7iRm6FADd4W0f4cD2zqasGj+2LSZLupQ74MuUtQld1N1jVowkj1yRzfr+2NwFd/VnK8Y5+DHbu3HWDDv2dSk7l43Rzex045z6/0ZEXLcjgYEzDrWjdIXo8vJ031ymrTtFZ+/xTQRW2aPTHD/6y6pSc4ygt5J5RKUkRphaLT03jZHf9cwwSVS3PSQPHxIypqI1jfTG2PsU8F1ibNq4QIDAQAB",
   "name": "SocialScribe - AI Replies for Twitter, LinkedIn",
   "description": "Boost your Twitter and LinkedIn interactions with SocialScribe. Deliver engaging replies instantly with a single click.",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "options_page": "./assets/settings.html",
   "options_ui": {
     "page": "./assets/settings.html",
@@ -47,6 +47,10 @@
     },
     {
       "resources": ["/assets/settings.html"],
+      "matches": ["<all_urls>"]
+    },
+    {
+      "resources": ["styles.css", "./lib/bootstrap.min.css"],
       "matches": ["<all_urls>"]
     }
   ]
